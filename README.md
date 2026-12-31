@@ -22,4 +22,10 @@ Open the hosted page in Safari, tap Share, then **Add to Home Screen**.
 2. Create a fine-grained personal access token that can access only that repository, with **Contents: Read and write**.
 3. In the app, open **Edit**, then **Set up sync**, and enter the repository and token. Repeat on each device.
 
+To show your own picture at the top, put a `hero.jpg` (landscape, under 1 MB) in the same private repository.
+
 The token is kept on the device. Changes merge one tick at a time, and the newest change to the same tick wins.
+
+## Fonts
+
+`fonts/` holds small subsets of Yuji Boku, Shippori Mincho B1 and Zen Kaku Gothic New, all under the [SIL Open Font License 1.1](https://openfontlicense.org).
