@@ -10,7 +10,7 @@ $s = (New-Object -ComObject WScript.Shell).CreateShortcut($lnk)
 $s.TargetPath = $edge
 $s.Arguments = '--app="{0}" --user-data-dir="{1}" --no-first-run --window-size=520,900' -f ([uri]"$dir\index.html").AbsoluteUri, $data
 $s.WorkingDirectory = $dir
-$s.IconLocation = "$dir\icon.ico,0"
+$s.IconLocation = "$dir\red-sun.ico,0"
 $s.Save()
 
 Add-Type -TypeDefinition @'
