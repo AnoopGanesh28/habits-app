@@ -1,0 +1,5 @@
+# Personal data never belongs in this repository
+my-habits.js
+habits.json
+habits-backup-*.json
+habit-tracker-data/
