@@ -1,5 +1,5 @@
 // Opens the saved copy at once and refreshes it in the background, so updates appear the next time it opens.
-const CACHE = 'habits-2';
+const CACHE = 'habits-3';
 const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png',
   'fonts/brush.woff2', 'fonts/mincho-800.woff2', 'fonts/gothic-400.woff2', 'fonts/gothic-700.woff2'];
 self.addEventListener('install', e => e.waitUntil(
